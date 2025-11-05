@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez Thomas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        header {
+            background-color: #ff6347;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        article {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: white;
+        }
+        .menu-text {
+            text-align: center;
+            color: black;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #ff6347;
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images/restaurantlogonobackground.png" alt="Chez Thomas Logo" id="header-img" width="200" height="200">
+        <h1>Welcome to Chez Thomas!</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order-form">Place Your Order</a></li>
+            </ul>
+        </nav>
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <article>
+                <div class="menu-text">
+                    <img src="images/pythoncake.png" alt="Python Cake" width="200" height="150">
+                    <h3>Python Cake</h3>
+                    <p>A delicious cake made with rich chocolate and topped with a creamy frosting.<br>
+                    <i>$6.99</i></p>
+                </div>
+            </article>
+            <article>
+                <div class="menu-text">
+                    <img src="images/htmlcookies.png" alt="HTML Cookies" width="200" height="150">
+                    <h3>HTML Cookies</h3>
+                    <p>Delicious cookies shaped like HTML tags and decorated with icing.<br>
+                    <i>$8.99</i></p>
+                </div>
+            </article>
+            <article>
+                <div class="menu-text">
+                    <img src="images/csscandy.png" alt="CSS Candy" width="200" height="150">
+                    <h3>CSS Candy</h3>
+                    <p>Colorful candy shaped like CSS elements and sprinkled with edible glitter.<br>
+                    <i>$4.99</i></p>
+                </div>
+            </article>
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="" method="">
+                <label for="python_cake">Python Cake</label>
+                <input type="number" name="python_cake" min="0" value="0"><br><br>
+                <textarea rows="4" cols="50" placeholder="Add special instructions here..."></textarea><br><br>
+                <label for="html_cookies">HTML Cookies</label>
+                <input type="number" name="html_cookies" min="0" value="0"><br><br>
+                <textarea rows="4" cols="50" placeholder="Add special instructions here..."></textarea><br><br>
+                <label for="css_candy">CSS Candy</label>
+                <input type="number" name="css_candy" min="0" value="0"><br><br>
+                <textarea rows="4" cols="50" placeholder="Add special instructions here..."></textarea><br><br>
+                <label for="sides&add-ons">Sides & Add-ons</label><br>
+                <input type="checkbox" name="sides&add-ons" value="extra_frosting"> Extra Frosting ($1.00)<br>
+                <input type="checkbox" name="sides&add-ons" value="sprinkles"> Sprinkles ($0.50)<br>
+                <input type="checkbox" name="sides&add-ons" value="whipped_cream"> Whipped Cream ($0.75)<br><br>
+                <input type="submit" value="Go To Checkout" style="width: 500px; height: 50px;">
+            </form>
+                
+    <footer>
+        <p>Made with love by LazyTurtle02</p>
+</body>
+</html>
